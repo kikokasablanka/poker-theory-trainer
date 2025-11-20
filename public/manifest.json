@@ -1,0 +1,29 @@
+{
+  "name": "Poker Theory Trainer",
+  "short_name": "Poker Trainer",
+  "description": "Learn poker theory with interactive lessons",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0D7C4C",
+  "theme_color": "#0D7C4C",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["education", "games"],
+  "prefer_related_applications": false
+}
+

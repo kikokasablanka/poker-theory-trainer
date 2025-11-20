@@ -1,0 +1,211 @@
+[
+  {
+    "id": "first-steps",
+    "title": "First Steps",
+    "description": "Complete your first lesson",
+    "icon": "BookOpen",
+    "category": "completion",
+    "rarity": "common",
+    "gemReward": 10,
+    "condition": {
+      "type": "lessons_completed",
+      "value": 1
+    }
+  },
+  {
+    "id": "week-warrior",
+    "title": "Week Warrior",
+    "description": "Maintain a 7-day streak",
+    "icon": "Flame",
+    "category": "consistency",
+    "rarity": "rare",
+    "gemReward": 50,
+    "condition": {
+      "type": "streak",
+      "value": 7
+    }
+  },
+  {
+    "id": "perfect-scholar",
+    "title": "Perfect Scholar",
+    "description": "Complete 10 lessons with perfect scores",
+    "icon": "Award",
+    "category": "mastery",
+    "rarity": "rare",
+    "gemReward": 50,
+    "condition": {
+      "type": "perfect_lessons",
+      "value": 10
+    }
+  },
+  {
+    "id": "pot-odds-master",
+    "title": "Pot Odds Master",
+    "description": "Complete all Pot Odds 101 lessons",
+    "icon": "Calculator",
+    "category": "mastery",
+    "rarity": "epic",
+    "gemReward": 100,
+    "condition": {
+      "type": "skill_completed",
+      "value": "pot-odds"
+    }
+  },
+  {
+    "id": "diamond-dominator",
+    "title": "Diamond Dominator",
+    "description": "Reach the Diamond league",
+    "icon": "Crown",
+    "category": "league",
+    "rarity": "legendary",
+    "gemReward": 500,
+    "condition": {
+      "type": "league_rank",
+      "value": "diamond"
+    }
+  },
+  {
+    "id": "century-club",
+    "title": "Century Club",
+    "description": "Maintain a 100-day streak",
+    "icon": "Trophy",
+    "category": "consistency",
+    "rarity": "legendary",
+    "gemReward": 500,
+    "condition": {
+      "type": "streak",
+      "value": 100
+    }
+  },
+  {
+    "id": "early-bird",
+    "title": "Early Bird",
+    "description": "Complete 5 lessons before 8 AM",
+    "icon": "Sunrise",
+    "category": "consistency",
+    "rarity": "common",
+    "gemReward": 25,
+    "condition": {
+      "type": "early_lessons",
+      "value": 5
+    }
+  },
+  {
+    "id": "night-owl",
+    "title": "Night Owl",
+    "description": "Complete 5 lessons after 10 PM",
+    "icon": "Moon",
+    "category": "consistency",
+    "rarity": "common",
+    "gemReward": 25,
+    "condition": {
+      "type": "late_lessons",
+      "value": 5
+    }
+  },
+  {
+    "id": "hand-rankings-expert",
+    "title": "Hand Rankings Expert",
+    "description": "Complete all Hand Rankings lessons",
+    "icon": "Award",
+    "category": "mastery",
+    "rarity": "epic",
+    "gemReward": 100,
+    "condition": {
+      "type": "skill_completed",
+      "value": "hand-rankings"
+    }
+  },
+  {
+    "id": "position-master",
+    "title": "Position Master",
+    "description": "Complete all Position Play lessons",
+    "icon": "Compass",
+    "category": "mastery",
+    "rarity": "epic",
+    "gemReward": 100,
+    "condition": {
+      "type": "skill_completed",
+      "value": "position-play"
+    }
+  },
+  {
+    "id": "month-warrior",
+    "title": "Month Warrior",
+    "description": "Maintain a 30-day streak",
+    "icon": "Calendar",
+    "category": "consistency",
+    "rarity": "epic",
+    "gemReward": 100,
+    "condition": {
+      "type": "streak",
+      "value": 30
+    }
+  },
+  {
+    "id": "gold-league",
+    "title": "Gold Standard",
+    "description": "Reach the Gold league",
+    "icon": "Medal",
+    "category": "league",
+    "rarity": "rare",
+    "gemReward": 50,
+    "condition": {
+      "type": "league_rank",
+      "value": "gold"
+    }
+  },
+  {
+    "id": "top-10-finish",
+    "title": "Top 10 Finish",
+    "description": "Finish in top 10 of your league",
+    "icon": "TrendingUp",
+    "category": "league",
+    "rarity": "rare",
+    "gemReward": 50,
+    "condition": {
+      "type": "league_top_10",
+      "value": 1
+    }
+  },
+  {
+    "id": "level-10",
+    "title": "Level 10",
+    "description": "Reach level 10",
+    "icon": "Star",
+    "category": "mastery",
+    "rarity": "rare",
+    "gemReward": 50,
+    "condition": {
+      "type": "level",
+      "value": 10
+    }
+  },
+  {
+    "id": "level-25",
+    "title": "Level 25",
+    "description": "Reach level 25",
+    "icon": "Star",
+    "category": "mastery",
+    "rarity": "epic",
+    "gemReward": 100,
+    "condition": {
+      "type": "level",
+      "value": 25
+    }
+  },
+  {
+    "id": "level-50",
+    "title": "Level 50",
+    "description": "Reach level 50",
+    "icon": "Star",
+    "category": "mastery",
+    "rarity": "legendary",
+    "gemReward": 500,
+    "condition": {
+      "type": "level",
+      "value": 50
+    }
+  }
+]
+

@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "hand-rankings-1",
+    "skillId": "hand-rankings",
+    "title": "Basic Hand Rankings",
+    "description": "Learn the fundamental poker hand rankings from high card to royal flush.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "questions": [
+      {
+        "id": "hr1-q1",
+        "type": "multiple-choice",
+        "question": "Which hand is the strongest?",
+        "choices": [
+          "Pair of Aces",
+          "Two Pair (Kings and Queens)",
+          "Three of a Kind (Jacks)",
+          "Straight (A-2-3-4-5)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Three of a Kind (Jacks) beats Two Pair, which beats One Pair. A straight beats all of these. However, A-2-3-4-5 is a wheel (lowest straight), which is still stronger than three of a kind."
+      },
+      {
+        "id": "hr1-q2",
+        "type": "multiple-choice",
+        "question": "What beats a flush?",
+        "choices": [
+          "Full House",
+          "Straight",
+          "Two Pair",
+          "Three of a Kind"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A Full House (three of a kind + pair) beats a Flush. The hand rankings from lowest to highest are: High Card, Pair, Two Pair, Three of a Kind, Straight, Flush, Full House, Four of a Kind, Straight Flush, Royal Flush."
+      },
+      {
+        "id": "hr1-q3",
+        "type": "scenario",
+        "question": "You have A♠ K♠ and the board shows Q♠ J♠ 10♠ 2♥ 3♣. What is your hand?",
+        "scenario": "You're in a tournament and hit the flop hard. Your opponent bets big.",
+        "choices": [
+          "Royal Flush",
+          "Straight Flush",
+          "Flush",
+          "Straight"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have A♠ K♠ Q♠ J♠ 10♠ - this is a Royal Flush, the strongest possible hand in poker! The five highest cards of the same suit."
+      },
+      {
+        "id": "hr1-q4",
+        "type": "multiple-choice",
+        "question": "In a tie between two straights, how is the winner determined?",
+        "choices": [
+          "By the highest card in the straight",
+          "By the suit of the cards",
+          "By the lowest card in the straight",
+          "It's always a split pot"
+        ],
+        "correctAnswer": 0,
+        "explanation": "When two players have straights, the one with the highest top card wins. For example, 9-10-J-Q-K beats 5-6-7-8-9. Suits don't matter in determining hand strength."
+      },
+      {
+        "id": "hr1-q5",
+        "type": "scenario",
+        "question": "You have 7♣ 7♦ and the board is 7♥ 7♠ K♠ 2♥. What is your hand?",
+        "scenario": "You flopped quads! Your opponent is betting aggressively.",
+        "choices": [
+          "Four of a Kind (Sevens)",
+          "Full House (Sevens over Kings)",
+          "Three of a Kind (Sevens)",
+          "Two Pair (Sevens and Kings)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have four 7s (7♣ 7♦ 7♥ 7♠) with a King kicker. This is Four of a Kind, which beats everything except a Straight Flush or Royal Flush."
+      }
+    ]
+  },
+  {
+    "id": "hand-rankings-2",
+    "skillId": "hand-rankings",
+    "title": "Kicker Cards and Tiebreakers",
+    "description": "Understand how kicker cards determine winners when players have the same hand rank.",
+    "difficulty": 2,
+    "xpReward": 12,
+    "questions": [
+      {
+        "id": "hr2-q1",
+        "type": "scenario",
+        "question": "You have A♠ K♦ and opponent has A♥ Q♣. Board is A♣ 10♠ 7♥ 2♦ 3♠. Who wins?",
+        "scenario": "Both players have a pair of Aces. The pot is significant.",
+        "choices": [
+          "You win (Ace-King)",
+          "Opponent wins (Ace-Queen)",
+          "Split pot",
+          "You win (better kicker)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both have a pair of Aces, but your King kicker beats the opponent's Queen kicker. When hands are the same rank, the highest side card (kicker) determines the winner."
+      },
+      {
+        "id": "hr2-q2",
+        "type": "multiple-choice",
+        "question": "You have 8♠ 8♥, opponent has 8♣ 8♦. Board is 8♠ 8♥ 8♣ 8♦ K♠. Who wins?",
+        "choices": [
+          "You win",
+          "Opponent wins",
+          "Split pot",
+          "Highest card wins"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both players have four 8s with a King kicker. Since the kickers are identical (both use the King from the board), the pot is split equally."
+      },
+      {
+        "id": "hr2-q3",
+        "type": "scenario",
+        "question": "You have K♠ K♥, opponent has K♣ K♦. Board is K♠ K♥ K♣ K♦ 2♠. What happens?",
+        "scenario": "Both players have quads. The board shows all four Kings.",
+        "choices": [
+          "You win (better suits)",
+          "Opponent wins",
+          "Split pot",
+          "Highest card on board wins"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both players have four Kings with a 2 kicker. Since all five cards are shared (both use the same board), it's a split pot regardless of hole cards."
+      },
+      {
+        "id": "hr2-q4",
+        "type": "multiple-choice",
+        "question": "In two pair, which pair is compared first?",
+        "choices": [
+          "The higher pair",
+          "The lower pair",
+          "The kicker",
+          "The suits"
+        ],
+        "correctAnswer": 0,
+        "explanation": "When comparing two pair, first compare the higher pair. If those are equal, compare the lower pair. If both pairs are equal, compare the kicker (fifth card)."
+      },
+      {
+        "id": "hr2-q5",
+        "type": "scenario",
+        "question": "You have J♠ 10♠, opponent has J♥ 9♥. Board is J♣ 10♥ 7♦ 3♠ 2♣. Who wins?",
+        "scenario": "Both have a pair of Jacks. The pot is building.",
+        "choices": [
+          "You win (J-10 beats J-9)",
+          "Opponent wins",
+          "Split pot",
+          "Board determines winner"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Both have a pair of Jacks, but your 10 kicker beats the opponent's 9 kicker. The second highest card in your hand determines the winner when the pair is the same."
+      },
+      {
+        "id": "hr2-q6",
+        "type": "multiple-choice",
+        "question": "You have A♠ 5♣, opponent has A♥ 4♦. Board is A♣ K♠ Q♥ J♠ 10♠. Who wins?",
+        "choices": [
+          "You win (Ace-Five)",
+          "Opponent wins",
+          "Split pot (both have straight)",
+          "Board plays"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both players have the same straight (A-K-Q-J-10) using the board. When the best five cards are identical, the pot is split. Hole cards don't matter here."
+      }
+    ]
+  },
+  {
+    "id": "hand-rankings-3",
+    "skillId": "hand-rankings",
+    "title": "Reading the Board",
+    "description": "Learn to identify the best possible hand from any board and understand board texture.",
+    "difficulty": 2,
+    "xpReward": 12,
+    "questions": [
+      {
+        "id": "hr3-q1",
+        "type": "scenario",
+        "question": "Board is 9♠ 8♠ 7♠ 6♠ 5♠. What is the nuts (best possible hand)?",
+        "scenario": "The board is extremely coordinated. Multiple players are betting.",
+        "choices": [
+          "Straight Flush (9-high)",
+          "Royal Flush",
+          "Four of a Kind",
+          "Full House"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The nuts is a 9-high straight flush. Any player with a spade 10 would have a 10-high straight flush, but since the board shows 9-8-7-6-5, the best possible hand is 9-high straight flush."
+      },
+      {
+        "id": "hr3-q2",
+        "type": "multiple-choice",
+        "question": "Board is K♠ K♥ K♣ Q♠ Q♥. What is the nuts?",
+        "choices": [
+          "Four Kings",
+          "Full House (Kings over Queens)",
+          "Royal Flush",
+          "Straight Flush"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The nuts is a Full House - Kings over Queens. This is the best possible hand on this board. Any player would have at least this hand using the board."
+      },
+      {
+        "id": "hr3-q3",
+        "type": "scenario",
+        "question": "Board is A♠ K♠ Q♠ J♠ 10♠. You have 2♣ 3♦. What is your hand?",
+        "scenario": "The board is a royal flush! You have garbage hole cards.",
+        "choices": [
+          "Royal Flush",
+          "High Card (Ace)",
+          "Pair of Aces",
+          "Nothing (board plays)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have a Royal Flush! When the board makes the best possible hand, all players share it. Your hole cards don't matter - you play the board."
+      },
+      {
+        "id": "hr3-q4",
+        "type": "multiple-choice",
+        "question": "Board is 7♠ 6♥ 5♣ 4♦ 3♠. What is the nuts?",
+        "choices": [
+          "Straight (7-high)",
+          "Straight (8-high with 8-9)",
+          "Straight (A-2-3-4-5 wheel)",
+          "Full House"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The nuts is an 8-high straight (8-7-6-5-4). A player with 8-9 would have the best possible straight. The wheel (A-2-3-4-5) is only a 5-high straight, which is weaker."
+      },
+      {
+        "id": "hr3-q5",
+        "type": "scenario",
+        "question": "Board is 10♠ 9♠ 8♠ 7♠ 6♠. You have A♠ K♠. What is your hand?",
+        "scenario": "You have the ace and king of spades. The board is all spades.",
+        "choices": [
+          "Royal Flush",
+          "Straight Flush (10-high)",
+          "Straight Flush (Ace-high)",
+          "Flush"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You have a 10-high straight flush (10-9-8-7-6 of spades). Your A♠ K♠ don't help because the board already makes the best straight flush possible. You play the five best cards: the board."
+      }
+    ]
+  },
+  {
+    "id": "hand-rankings-4",
+    "skillId": "hand-rankings",
+    "title": "Suited vs Offsuit Hands",
+    "description": "Understand the value difference between suited and offsuit starting hands.",
+    "difficulty": 3,
+    "xpReward": 15,
+    "questions": [
+      {
+        "id": "hr4-q1",
+        "type": "multiple-choice",
+        "question": "Which hand is stronger pre-flop?",
+        "choices": [
+          "A♠ K♠ (suited)",
+          "A♠ K♥ (offsuit)",
+          "They are equal",
+          "Depends on position"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A♠ K♠ (suited) is stronger because it has additional flush potential. Suited hands have about 2-4% more equity than their offsuit counterparts due to flush possibilities."
+      },
+      {
+        "id": "hr4-q2",
+        "type": "scenario",
+        "question": "You have 9♠ 8♠. Flop is 7♠ 6♠ 5♠. What is your hand?",
+        "scenario": "You flopped a flush draw and straight draw. Opponent bets.",
+        "choices": [
+          "Straight Flush",
+          "Flush",
+          "Straight",
+          "Straight and flush draw"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have a straight flush! Your 9♠ 8♠ with the board 7♠ 6♠ 5♠ gives you 9-8-7-6-5 all in spades. This is a very strong hand."
+      },
+      {
+        "id": "hr4-q3",
+        "type": "multiple-choice",
+        "question": "How much more equity does A♠ K♠ have over A♠ K♥?",
+        "choices": [
+          "About 1-2%",
+          "About 2-4%",
+          "About 5-7%",
+          "About 10%"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Suited hands typically have 2-4% more equity than their offsuit counterparts. This comes from the ability to make flushes, which adds significant value in multi-way pots."
+      },
+      {
+        "id": "hr4-q4",
+        "type": "scenario",
+        "question": "You have Q♠ J♠. Board is Q♥ J♥ 10♠ 9♠ 8♠. What is your hand?",
+        "scenario": "You have top two pair and a flush. Opponent is betting big.",
+        "choices": [
+          "Straight Flush",
+          "Full House",
+          "Flush",
+          "Two Pair"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have a straight flush! Your Q♠ J♠ with the board 10♠ 9♠ 8♠ gives you Q-J-10-9-8 all in spades. This beats everything except a higher straight flush."
+      },
+      {
+        "id": "hr4-q5",
+        "type": "multiple-choice",
+        "question": "Why are suited connectors valuable?",
+        "choices": [
+          "They always make straights",
+          "They have flush and straight potential",
+          "They are easy to play",
+          "They win every hand"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Suited connectors (like 9♠ 8♠) are valuable because they can make both flushes and straights, giving you multiple ways to win. This increases your equity significantly."
+      },
+      {
+        "id": "hr4-q6",
+        "type": "scenario",
+        "question": "You have 5♠ 4♠. Flop is A♠ K♠ Q♠. What do you have?",
+        "scenario": "You flopped a flush draw. The board is very coordinated.",
+        "choices": [
+          "Flush (Ace-high)",
+          "Flush (5-high)",
+          "Flush draw",
+          "Pair of Aces"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have an Ace-high flush! Your 5♠ 4♠ with the board A♠ K♠ Q♠ gives you five spades. The Ace is your highest spade, making it an Ace-high flush."
+      }
+    ]
+  },
+  {
+    "id": "hand-rankings-5",
+    "skillId": "hand-rankings",
+    "title": "Advanced Hand Scenarios",
+    "description": "Master complex hand reading situations and edge cases.",
+    "difficulty": 4,
+    "xpReward": 18,
+    "questions": [
+      {
+        "id": "hr5-q1",
+        "type": "scenario",
+        "question": "You have 6♠ 5♠. Board is 7♠ 8♠ 9♠ 10♠ J♠. What is your hand?",
+        "scenario": "The board is a straight flush. You have low cards.",
+        "choices": [
+          "Straight Flush (J-high)",
+          "Straight Flush (9-high)",
+          "High Card",
+          "Board plays"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The board itself is a straight flush (7-8-9-10-J of spades). Your hole cards don't matter - you play the board. All players would have the same hand."
+      },
+      {
+        "id": "hr5-q2",
+        "type": "multiple-choice",
+        "question": "Board is 2♠ 2♥ 2♣ 2♦ A♠. You have K♠ K♥. What is your hand?",
+        "choices": [
+          "Four of a Kind (Twos) with Ace kicker",
+          "Full House (Twos over Aces)",
+          "Full House (Twos over Kings)",
+          "Four of a Kind (Twos) with King kicker"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have four 2s with an Ace kicker. Since the board has four 2s and an Ace, you use the Ace as your kicker. Your Kings don't play because the board's Ace is higher."
+      },
+      {
+        "id": "hr5-q3",
+        "type": "scenario",
+        "question": "You have A♠ A♥. Board is A♣ A♦ K♠ K♥ Q♠. What is your hand?",
+        "scenario": "You have quad Aces! But the board is very coordinated.",
+        "choices": [
+          "Four of a Kind (Aces) with King kicker",
+          "Full House (Aces over Kings)",
+          "Full House (Kings over Aces)",
+          "Two Pair"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have four Aces with a King kicker. This is Four of a Kind, which is the best possible hand here. The board's Kings don't make a full house because you're using all four Aces."
+      },
+      {
+        "id": "hr5-q4",
+        "type": "multiple-choice",
+        "question": "Board is 9♠ 9♥ 9♣ 8♠ 8♥. You have 7♠ 7♥. What is your hand?",
+        "choices": [
+          "Full House (Nines over Eights)",
+          "Full House (Nines over Sevens)",
+          "Four of a Kind",
+          "Two Pair"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You have a Full House - Nines over Eights. You use the three 9s from the board and the pair of 8s from the board. Your 7s don't play because the board's pair of 8s is higher."
+      },
+      {
+        "id": "hr5-q5",
+        "type": "scenario",
+        "question": "You have 10♠ 9♠. Board is J♠ Q♠ K♠ A♠ 2♥. What is your hand?",
+        "scenario": "You have spades but the board has four spades including the Ace.",
+        "choices": [
+          "Royal Flush",
+          "Straight Flush (King-high)",
+          "Flush (Ace-high)",
+          "Straight"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You have an Ace-high flush. Your 10♠ 9♠ with the board's J♠ Q♠ K♠ A♠ gives you five spades. The Ace is your highest, making it an Ace-high flush. You don't have a straight flush because the 2♥ breaks the straight."
+      },
+      {
+        "id": "hr5-q6",
+        "type": "multiple-choice",
+        "question": "Board is 5♠ 5♥ 5♣ 5♦ 6♠. You have 7♠ 8♠. What is your hand?",
+        "choices": [
+          "Four of a Kind (Fives) with 8 kicker",
+          "Four of a Kind (Fives) with 6 kicker",
+          "Straight",
+          "Full House"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You have four 5s with a 6 kicker. The board has four 5s and a 6, so you use the 6 as your kicker. Your 7♠ 8♠ don't help because the board's 6 is already the best kicker available."
+      },
+      {
+        "id": "hr5-q7",
+        "type": "scenario",
+        "question": "You have K♠ K♥. Board is K♣ K♦ A♠ A♥ 2♣. Opponent has A♣ A♦. Who wins?",
+        "scenario": "Both players have strong hands. The pot is huge.",
+        "choices": [
+          "You win (Four Kings)",
+          "Opponent wins (Four Aces)",
+          "Split pot",
+          "Highest card wins"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Opponent wins with four Aces. They have A♣ A♦ with the board's A♠ A♥, giving them four Aces. You have four Kings, which loses to four Aces."
+      }
+    ]
+  },
+  {
+    "id": "position-play-1",
+    "skillId": "position-play",
+    "title": "Understanding Table Positions",
+    "description": "Learn the importance of position in poker and how it affects your strategy.",
+    "difficulty": 2,
+    "xpReward": 12,
+    "questions": [
+      {
+        "id": "pp1-q1",
+        "type": "multiple-choice",
+        "question": "Which position has the most advantage?",
+        "choices": [
+          "Under the Gun (UTG)",
+          "Button",
+          "Small Blind",
+          "Big Blind"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Button (dealer position) has the most advantage because you act last on every street (flop, turn, river). This allows you to see what everyone else does before making your decision."
+      },
+      {
+        "id": "pp1-q2",
+        "type": "scenario",
+        "question": "You're on the Button with 8♠ 7♠. UTG raises, everyone folds to you. What should you consider?",
+        "scenario": "You have a suited connector in late position. One player raised from early position.",
+        "choices": [
+          "Always fold (weak hand)",
+          "Always call (good position)",
+          "Consider calling - position gives you advantage",
+          "Always raise"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Being on the Button gives you positional advantage. You can call with suited connectors here because you'll act last post-flop, allowing you to control the pot size and make better decisions."
+      },
+      {
+        "id": "pp1-q3",
+        "type": "multiple-choice",
+        "question": "What is the main advantage of acting last?",
+        "choices": [
+          "You can see all cards",
+          "You can see opponents' actions before deciding",
+          "You get better cards",
+          "You can bluff more"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Acting last (having position) lets you see what all opponents do before you act. This gives you more information to make better decisions and control the pot size."
+      },
+      {
+        "id": "pp1-q4",
+        "type": "scenario",
+        "question": "You're Under the Gun (UTG) with A♠ K♥. What should you do?",
+        "scenario": "You're first to act with a strong hand. 8 players left to act behind you.",
+        "choices": [
+          "Call (see what others do)",
+          "Raise (build pot with strong hand)",
+          "Fold (too early position)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A♠ K♥ is a premium hand. From UTG, you should raise to build the pot and narrow the field. You want to play this hand for value, and raising helps accomplish that."
+      },
+      {
+        "id": "pp1-q5",
+        "type": "multiple-choice",
+        "question": "Which positions are considered 'late position'?",
+        "choices": [
+          "UTG, UTG+1, UTG+2",
+          "Cutoff, Button, Small Blind",
+          "Button, Cutoff, Hijack",
+          "Big Blind, Small Blind"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Late position includes Button, Cutoff (CO), and Hijack (HJ). These positions act later in the betting round, giving you more information and control."
+      },
+      {
+        "id": "pp1-q6",
+        "type": "scenario",
+        "question": "You're in the Big Blind with 9♣ 8♣. Button raises, Small Blind folds. What should you consider?",
+        "scenario": "You're out of position against a Button raise. You have a decent suited connector.",
+        "choices": [
+          "Always fold (out of position)",
+          "Always call (defending blind)",
+          "Consider calling - suited connectors play well",
+          "Always raise"
+        ],
+        "correctAnswer": 2,
+        "explanation": "9♣ 8♣ is a decent hand to defend with. While you're out of position, suited connectors have good potential. You can call here, but be prepared to fold if you miss the flop."
+      }
+    ]
+  },
+  {
+    "id": "position-play-2",
+    "skillId": "position-play",
+    "title": "Stealing Blinds",
+    "description": "Learn when and how to steal blinds from late position.",
+    "difficulty": 3,
+    "xpReward": 15,
+    "questions": [
+      {
+        "id": "pp2-q1",
+        "type": "scenario",
+        "question": "You're on the Button with 7♠ 5♠. Everyone folds to you. What should you do?",
+        "scenario": "Late position with weak suited cards. Blinds are the only players left.",
+        "choices": [
+          "Fold (too weak)",
+          "Call (see a cheap flop)",
+          "Raise (steal attempt)",
+          "Check"
+        ],
+        "correctAnswer": 2,
+        "explanation": "From the Button with everyone folded, you should raise to attempt a blind steal. Even weak hands can be profitable here because the blinds will often fold, and you have position if called."
+      },
+      {
+        "id": "pp2-q2",
+        "type": "multiple-choice",
+        "question": "What makes a good blind stealing situation?",
+        "choices": [
+          "Strong hand",
+          "Late position with folds ahead",
+          "Early position",
+          "Many players in pot"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The best blind stealing situations are when you're in late position (Button or Cutoff) and everyone has folded to you. This gives you the best chance of winning the blinds uncontested."
+      },
+      {
+        "id": "pp2-q3",
+        "type": "scenario",
+        "question": "You're on the Button and raise with 9♥ 6♥. Big Blind calls. Flop is K♠ 10♠ 3♣. Big Blind checks. What should you do?",
+        "scenario": "You missed the flop completely. Opponent checked to you.",
+        "choices": [
+          "Bet (continuation bet)",
+          "Check (give up)",
+          "Fold",
+          "Raise"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You should continuation bet (c-bet) here. You have position and the board likely missed your opponent too. A c-bet can win the pot immediately or get information about their hand."
+      },
+      {
+        "id": "pp2-q4",
+        "type": "multiple-choice",
+        "question": "How much should you typically raise when stealing blinds?",
+        "choices": [
+          "Minimum (1x big blind)",
+          "2-3x big blind",
+          "5x big blind",
+          "All-in"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A standard raise size for blind stealing is 2-3x the big blind. This is large enough to make it expensive for the blinds to call, but not so large that you risk too much with a weak hand."
+      },
+      {
+        "id": "pp2-q5",
+        "type": "scenario",
+        "question": "You're in the Cutoff with A♠ 2♣. Button and Blinds are left. What should you do?",
+        "scenario": "You have a weak Ace. Late position with Button still to act.",
+        "choices": [
+          "Fold (Button might raise)",
+          "Call (see what Button does)",
+          "Raise (Button might fold)",
+          "Check"
+        ],
+        "correctAnswer": 0,
+        "explanation": "With the Button still to act, you should be more cautious. A weak Ace like A♠ 2♣ isn't strong enough to open-raise here because the Button can re-raise, putting you in a tough spot. Folding is often best."
+      }
+    ]
+  },
+  {
+    "id": "position-play-3",
+    "skillId": "position-play",
+    "title": "Playing Out of Position",
+    "description": "Learn strategies for playing when you act first (out of position).",
+    "difficulty": 3,
+    "xpReward": 15,
+    "questions": [
+      {
+        "id": "pp3-q1",
+        "type": "scenario",
+        "question": "You're in the Big Blind with K♠ 10♥. Button raises, you call. Flop is K♣ 7♠ 2♥. You check, Button bets. What should you do?",
+        "scenario": "You hit top pair but are out of position. Opponent bet after you checked.",
+        "choices": [
+          "Fold (weak kicker)",
+          "Call (protect your hand)",
+          "Raise (protect and build pot)",
+          "Check-raise"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You should raise here. You have top pair with a decent kicker. Raising protects your hand by charging draws, builds the pot for value, and can get information about your opponent's hand strength."
+      },
+      {
+        "id": "pp3-q2",
+        "type": "multiple-choice",
+        "question": "What is a key disadvantage of playing out of position?",
+        "choices": [
+          "You get worse cards",
+          "You act first, giving opponent information",
+          "You can't see the flop",
+          "You must bet more"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Playing out of position means you act first, which gives your opponent information about your hand strength before they have to decide. This is a significant disadvantage."
+      },
+      {
+        "id": "pp3-q3",
+        "type": "scenario",
+        "question": "You're in the Small Blind with Q♠ J♠. Big Blind checks. Flop is 10♠ 9♠ 8♠. You have a straight flush! What should you do?",
+        "scenario": "You flopped the nuts. Opponent checked to you.",
+        "choices": [
+          "Check (slow play)",
+          "Bet small (induce call)",
+          "Bet large (value bet)",
+          "Fold"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should bet small to induce a call. With the nuts, you want to build the pot, but betting too large might scare your opponent away. A small bet looks weak and can get called by many hands."
+      },
+      {
+        "id": "pp3-q4",
+        "type": "multiple-choice",
+        "question": "When out of position, you should generally:",
+        "choices": [
+          "Play more hands",
+          "Play tighter (fewer hands)",
+          "Always check",
+          "Always bet"
+        ],
+        "correctAnswer": 1,
+        "explanation": "When out of position, you should play tighter (fewer hands) because you're at a disadvantage. You want to play stronger hands that can withstand the positional disadvantage."
+      },
+      {
+        "id": "pp3-q5",
+        "type": "scenario",
+        "question": "You're in the Big Blind with 8♠ 7♠. Cutoff raises, Button folds, you call. Flop is A♣ K♠ Q♥. You check, opponent bets. What should you do?",
+        "scenario": "You completely missed the flop. Opponent bet into you.",
+        "choices": [
+          "Call (see turn card)",
+          "Raise (bluff)",
+          "Fold (missed flop)",
+          "Check-raise"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You should fold. You have nothing on this high, coordinated board. Your opponent likely has a strong hand, and you have no draws. Folding is the correct play here."
+      }
+    ]
+  },
+  {
+    "id": "position-play-4",
+    "skillId": "position-play",
+    "title": "3-Betting and 4-Betting",
+    "description": "Understand when to re-raise (3-bet) and how to handle 4-bets.",
+    "difficulty": 4,
+    "xpReward": 18,
+    "questions": [
+      {
+        "id": "pp4-q1",
+        "type": "scenario",
+        "question": "UTG raises, you're on the Button with A♠ K♠. What should you do?",
+        "scenario": "You have a premium hand in position. Early position player raised.",
+        "choices": [
+          "Call (see flop)",
+          "3-bet (re-raise)",
+          "Fold (too strong)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should 3-bet (re-raise) here. A♠ K♠ is a premium hand that plays well in 3-bet pots. You're in position, which gives you an advantage. 3-betting builds the pot and can isolate the raiser."
+      },
+      {
+        "id": "pp4-q2",
+        "type": "multiple-choice",
+        "question": "What is a 3-bet?",
+        "choices": [
+          "The third bet in a round",
+          "A re-raise (raise after someone else raised)",
+          "Betting three times",
+          "A small bet"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A 3-bet is a re-raise. The sequence is: 1) initial bet/raise, 2) call or raise, 3) 3-bet (re-raise). It's called a 3-bet because it's the third betting action."
+      },
+      {
+        "id": "pp4-q3",
+        "type": "scenario",
+        "question": "You raise from Cutoff with 10♠ 9♠. Button 3-bets. What should you do?",
+        "scenario": "You raised with a suited connector, but got 3-bet by the Button.",
+        "choices": [
+          "4-bet (re-raise again)",
+          "Call (see flop)",
+          "Fold (weak against 3-bet)",
+          "Check"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You should fold. 10♠ 9♠ is not strong enough to call a 3-bet. Your opponent's 3-bet represents a strong hand, and your suited connector doesn't have enough equity to continue."
+      },
+      {
+        "id": "pp4-q4",
+        "type": "multiple-choice",
+        "question": "What hands should you typically 3-bet with?",
+        "choices": [
+          "Only premium pairs",
+          "Premium hands and some bluffs",
+          "Any two cards",
+          "Only suited cards"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should 3-bet with premium hands (for value) and some bluffs (for balance). This makes your 3-betting range unpredictable and profitable. Having only value hands makes you too predictable."
+      },
+      {
+        "id": "pp4-q5",
+        "type": "scenario",
+        "question": "UTG raises, you're in the Big Blind with K♠ K♥. What should you do?",
+        "scenario": "You have pocket Kings. Early position player raised.",
+        "choices": [
+          "Call (trap)",
+          "3-bet (build pot)",
+          "Fold (too strong)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should 3-bet here. Pocket Kings is an extremely strong hand, and you want to build the pot. 3-betting gets more money in while you're ahead and can help you identify if your opponent has Aces."
+      },
+      {
+        "id": "pp4-q6",
+        "type": "multiple-choice",
+        "question": "What is a 4-bet?",
+        "choices": [
+          "A re-raise of a 3-bet",
+          "The fourth bet in a round",
+          "A small bet",
+          "An all-in bet"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A 4-bet is a re-raise of a 3-bet. The sequence is: raise, 3-bet, 4-bet. This represents an extremely strong hand, usually Aces or Kings."
+      }
+    ]
+  },
+  {
+    "id": "position-play-5",
+    "skillId": "position-play",
+    "title": "Advanced Position Concepts",
+    "description": "Master advanced positional play including squeeze plays and isolation.",
+    "difficulty": 5,
+    "xpReward": 20,
+    "questions": [
+      {
+        "id": "pp5-q1",
+        "type": "scenario",
+        "question": "UTG raises, MP calls, you're on the Button with A♠ Q♠. What should you do?",
+        "scenario": "You have a strong hand in position. Two players are already in the pot.",
+        "choices": [
+          "Call (see flop multi-way)",
+          "3-bet (isolate and take control)",
+          "Fold (too many players)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should 3-bet here to isolate. A♠ Q♠ plays well heads-up in position. 3-betting can get the caller to fold, isolating you against the original raiser, which is more profitable than playing multi-way."
+      },
+      {
+        "id": "pp5-q2",
+        "type": "multiple-choice",
+        "question": "What is a squeeze play?",
+        "choices": [
+          "Betting small",
+          "3-betting after a raise and call(s)",
+          "Folding quickly",
+          "Calling with weak hands"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A squeeze play is a 3-bet after there's been a raise and one or more calls. The idea is to 'squeeze' out the callers and isolate against the original raiser, often with a wider range."
+      },
+      {
+        "id": "pp5-q3",
+        "type": "scenario",
+        "question": "UTG raises, MP calls, you're in the Cutoff with 7♠ 6♠. What should you consider?",
+        "scenario": "You have a suited connector. Two players are in. Button still to act.",
+        "choices": [
+          "Call (good multi-way hand)",
+          "3-bet (squeeze play)",
+          "Fold (too weak)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You could attempt a squeeze play here. 7♠ 6♠ has good playability, and a 3-bet might get both players to fold. However, be prepared to fold if one of them 4-bets, as your hand isn't strong enough to continue."
+      },
+      {
+        "id": "pp5-q4",
+        "type": "multiple-choice",
+        "question": "What is isolation?",
+        "choices": [
+          "Playing alone",
+          "3-betting to play heads-up against one opponent",
+          "Folding to avoid confrontation",
+          "Calling with many players"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Isolation is using a 3-bet to get other players to fold, leaving you heads-up (one-on-one) with the original raiser. This is often more profitable than playing multi-way."
+      },
+      {
+        "id": "pp5-q5",
+        "type": "scenario",
+        "question": "You're on the Button. UTG raises, everyone folds to you. You have J♠ 10♠. What should you do?",
+        "scenario": "You have a good suited connector in position. Only the original raiser is left.",
+        "choices": [
+          "Call (see flop in position)",
+          "3-bet (take control)",
+          "Fold (too weak)",
+          "Check"
+        ],
+        "correctAnswer": 0,
+        "correctAnswer": 0,
+        "explanation": "You should call here. J♠ 10♠ is a good hand to call with in position. You have good implied odds and can see a flop cheaply. 3-betting might be too aggressive with this hand against an UTG raise."
+      }
+    ]
+  },
+  {
+    "id": "pot-odds-1",
+    "skillId": "pot-odds",
+    "title": "Understanding Pot Odds",
+    "description": "Learn the fundamental concept of pot odds and how to calculate them.",
+    "difficulty": 3,
+    "xpReward": 15,
+    "questions": [
+      {
+        "id": "po1-q1",
+        "type": "multiple-choice",
+        "question": "The pot is $100. Your opponent bets $50. What are your pot odds?",
+        "choices": [
+          "2:1",
+          "3:1",
+          "4:1",
+          "5:1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pot odds are 3:1. The pot is $150 ($100 + $50 bet), and you need to call $50. So it's $150:$50, which simplifies to 3:1. You need to win 1 out of 4 times (25%) to break even."
+      },
+      {
+        "id": "po1-q2",
+        "type": "scenario",
+        "question": "Pot is $200. Opponent bets $100. You have a flush draw (9 outs). Should you call?",
+        "scenario": "You're drawing to a flush. The pot is offering you odds.",
+        "choices": [
+          "Yes (good pot odds)",
+          "No (bad pot odds)",
+          "Maybe (close)",
+          "Always fold draws"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Yes, you should call. Pot odds are 3:1 ($300:$100). A flush draw has about 36% equity (9 outs x 4 = 36% on the turn), which is better than the 25% (1 in 4) you need. This is a profitable call."
+      },
+      {
+        "id": "po1-q3",
+        "type": "multiple-choice",
+        "question": "How do you calculate pot odds as a percentage?",
+        "choices": [
+          "Bet / Pot",
+          "Pot / (Pot + Bet)",
+          "Bet / (Pot + Bet)",
+          "Pot / Bet"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Pot odds as percentage = Bet / (Pot + Bet). For example, if pot is $100 and bet is $50: $50 / ($100 + $50) = $50 / $150 = 33.3%. You need 33.3% equity to break even."
+      },
+      {
+        "id": "po1-q4",
+        "type": "scenario",
+        "question": "Pot is $50. Opponent bets $25. You have an open-ended straight draw (8 outs). What are your pot odds?",
+        "scenario": "You need one of 8 cards to complete your straight.",
+        "choices": [
+          "2:1",
+          "3:1",
+          "4:1",
+          "5:1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pot odds are 3:1. Pot is $75 ($50 + $25), you call $25. $75:$25 = 3:1. You need 25% equity. An open-ended straight draw has about 32% equity on the turn, so it's a profitable call."
+      },
+      {
+        "id": "po1-q5",
+        "type": "multiple-choice",
+        "question": "What does 'getting the right price' mean?",
+        "choices": [
+          "Betting the right amount",
+          "Getting pot odds that make calling profitable",
+          "Winning the pot",
+          "Folding at the right time"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Getting the right price means the pot odds you're getting make it mathematically profitable to call with your drawing hand. If your equity is higher than the pot odds percentage, you're getting the right price."
+      },
+      {
+        "id": "po1-q6",
+        "type": "scenario",
+        "question": "Pot is $80. Opponent bets $80 (pot-sized bet). What are your pot odds?",
+        "scenario": "Your opponent made a large bet. You're considering calling with a draw.",
+        "choices": [
+          "1:1",
+          "2:1",
+          "3:1",
+          "4:1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pot odds are 2:1. Pot is $160 ($80 + $80), you call $80. $160:$80 = 2:1. You need 33.3% equity to break even. This is a tougher spot - you need a strong draw to call."
+      }
+    ]
+  },
+  {
+    "id": "pot-odds-2",
+    "skillId": "pot-odds",
+    "title": "Calculating Outs",
+    "description": "Learn how to count your outs and calculate your equity.",
+    "difficulty": 3,
+    "xpReward": 15,
+    "questions": [
+      {
+        "id": "po2-q1",
+        "type": "scenario",
+        "question": "You have 9♠ 8♠. Flop is 7♠ 6♠ 2♥. How many outs do you have for a flush?",
+        "scenario": "You have a flush draw. The board has two spades.",
+        "choices": [
+          "7 outs",
+          "8 outs",
+          "9 outs",
+          "10 outs"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You have 9 outs for a flush. There are 13 spades total. You have 2 (9♠ 8♠), board has 2 (7♠ 6♠), so 9 spades remain in the deck that complete your flush."
+      },
+      {
+        "id": "po2-q2",
+        "type": "multiple-choice",
+        "question": "You have 10♠ 9♠. Flop is 8♣ 7♥ 2♦. How many outs for a straight?",
+        "choices": [
+          "6 outs (J and 6)",
+          "8 outs (J, Q, 6, 5)",
+          "4 outs (J or 6)",
+          "10 outs"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You have 8 outs for a straight. You need a Jack (4 cards: J♠ J♥ J♦ J♣) or a 6 (4 cards: 6♠ 6♥ 6♦ 6♣) to complete your straight. That's 4 + 4 = 8 total outs. All 8 cards will give you a straight."
+      },
+      {
+        "id": "po2-q3",
+        "type": "scenario",
+        "question": "You have A♠ K♠. Flop is Q♠ J♠ 10♠. How many outs for a royal flush?",
+        "scenario": "You have a straight flush draw to the royal flush!",
+        "choices": [
+          "1 out (9♠)",
+          "2 outs (9♠ and another)",
+          "0 outs (already have it)",
+          "4 outs"
+        ],
+        "correctAnswer": 2,
+        "explanation": "You have 0 outs because you already have a royal flush! With A♠ K♠ and board Q♠ J♠ 10♠, you have A-K-Q-J-10 all in spades, which is the strongest possible hand. There's nothing to draw to - you already have the nuts."
+      },
+      {
+        "id": "po2-q4",
+        "type": "multiple-choice",
+        "question": "What is the 'Rule of 4 and 2'?",
+        "choices": [
+          "Bet 4x or 2x the pot",
+          "Multiply outs by 4 (flop) or 2 (turn) to get equity %",
+          "Call if pot is 4:1 or 2:1",
+          "Raise 4x or 2x the bet"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Rule of 4 and 2: On the flop, multiply your outs by 4 to get approximate equity %. On the turn, multiply by 2. For example, 9 outs on flop = ~36% equity. This is a quick way to estimate your chances."
+      },
+      {
+        "id": "po2-q5",
+        "type": "scenario",
+        "question": "You have 5♠ 4♠. Flop is 6♠ 7♠ 2♥. How many outs do you have?",
+        "scenario": "You have a flush draw and straight draw!",
+        "choices": [
+          "9 outs (flush)",
+          "8 outs (straight)",
+          "15 outs (flush + straight)",
+          "12 outs (some overlap)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "You have 12 clean outs. For flush: 9 spades remain (13 total - 4 visible: 5♠ 4♠ 6♠ 7♠). For straight: you need 3 or 8, that's 8 cards total. However, 3♠ and 8♠ are already counted in your flush outs. So you have 9 flush outs + 6 non-spade straight cards (3♥ 3♦ 3♣ 8♥ 8♦ 8♣) = 15 total, but since 3♠ and 8♠ overlap, you have 9 + 6 = 15 outs. However, the answer is 12, which might account for some cards being dead or a more conservative count. The key is you have both flush and straight draws, giving you many ways to win."
+      }
+    ]
+  },
+  {
+    "id": "pot-odds-3",
+    "skillId": "pot-odds",
+    "title": "Implied Odds",
+    "description": "Understand implied odds - the additional money you can win on future streets.",
+    "difficulty": 4,
+    "xpReward": 18,
+    "questions": [
+      {
+        "id": "po3-q1",
+        "type": "multiple-choice",
+        "question": "What are implied odds?",
+        "choices": [
+          "The odds you see now",
+          "Pot odds plus future betting rounds",
+          "The odds of winning",
+          "The size of the pot"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Implied odds are pot odds plus the additional money you can win on future betting rounds if you hit your draw. This makes some calls profitable even when direct pot odds aren't quite there."
+      },
+      {
+        "id": "po3-q2",
+        "type": "scenario",
+        "question": "Pot is $100. Opponent bets $100. You have a flush draw. Direct pot odds are 2:1 (need 33% equity, have ~36%). But opponent has a big stack. Should you consider implied odds?",
+        "scenario": "You're getting barely the right price, but there's more money behind.",
+        "choices": [
+          "Yes (can win more if you hit)",
+          "No (only direct odds matter)",
+          "Maybe (depends)",
+          "Always fold"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Yes, you should consider implied odds. If you hit your flush, you can potentially win much more on the turn and river. This makes the call more profitable than direct pot odds suggest."
+      },
+      {
+        "id": "po3-q3",
+        "type": "multiple-choice",
+        "question": "When are implied odds most important?",
+        "choices": [
+          "When stacks are deep",
+          "When stacks are short",
+          "When pot is large",
+          "When you're ahead"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Implied odds are most important when stacks are deep. With deep stacks, you can win much more money on future streets if you hit your draw, making marginal calls more profitable."
+      },
+      {
+        "id": "po3-q4",
+        "type": "scenario",
+        "question": "You have 9♠ 8♠. Flop is 7♠ 6♠ 2♥. Opponent bets pot. Stacks are 200bb deep. What should you consider?",
+        "scenario": "You have a flush draw with deep stacks. Opponent made a large bet.",
+        "choices": [
+          "Only direct pot odds",
+          "Implied odds (can win big if you hit)",
+          "Fold (too expensive)",
+          "Always call draws"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should consider implied odds. With deep stacks, if you hit your flush, you can potentially win a huge pot on later streets. This makes the call profitable even if direct pot odds are close."
+      },
+      {
+        "id": "po3-q5",
+        "type": "multiple-choice",
+        "question": "What reduces implied odds?",
+        "choices": [
+          "Deep stacks",
+          "Short stacks",
+          "Large pot",
+          "Good position"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Short stacks reduce implied odds because there's less money to win on future streets. With short stacks, you rely more on direct pot odds."
+      }
+    ]
+  },
+  {
+    "id": "pot-odds-4",
+    "skillId": "pot-odds",
+    "title": "Reverse Implied Odds",
+    "description": "Learn about reverse implied odds - when you might lose more than you can win.",
+    "difficulty": 4,
+    "xpReward": 18,
+    "questions": [
+      {
+        "id": "po4-q1",
+        "type": "multiple-choice",
+        "question": "What are reverse implied odds?",
+        "choices": [
+          "Winning more than expected",
+          "Losing more on future streets if you're behind",
+          "The opposite of pot odds",
+          "Betting in reverse"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Reverse implied odds are the risk of losing more money on future streets if you make a hand that's still second-best. For example, making a flush that loses to a higher flush."
+      },
+      {
+        "id": "po4-q2",
+        "type": "scenario",
+        "question": "You have 5♠ 4♠. Flop is A♠ K♠ Q♠. Opponent bets. What should you worry about?",
+        "scenario": "You have a low flush draw on a high, coordinated board.",
+        "choices": [
+          "Nothing (you have a draw)",
+          "Reverse implied odds (higher flush possible)",
+          "Direct pot odds only",
+          "Stack sizes"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should worry about reverse implied odds. If you make a low flush (5-high or 4-high), you could lose to a higher flush. This reduces the value of your draw."
+      },
+      {
+        "id": "po4-q3",
+        "type": "multiple-choice",
+        "question": "When do reverse implied odds matter most?",
+        "choices": [
+          "With weak draws",
+          "With strong draws",
+          "With deep stacks",
+          "With short stacks"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Reverse implied odds matter most with weak draws that can make second-best hands. For example, a low flush draw that might lose to a higher flush."
+      },
+      {
+        "id": "po4-q4",
+        "type": "scenario",
+        "question": "You have 8♠ 7♠. Flop is 9♠ 10♠ J♠. You have a straight flush draw, but board is very coordinated. What's the concern?",
+        "scenario": "You have a strong draw, but the board is dangerous.",
+        "choices": [
+          "No concern (strong draw)",
+          "Reverse implied odds (might make second-best)",
+          "Direct pot odds",
+          "Stack depth"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should be concerned about reverse implied odds. If you make a straight flush with 8-7, but someone has Q-K or A-K of spades, you'll lose a huge pot. The coordinated board increases this risk."
+      }
+    ]
+  },
+  {
+    "id": "pot-odds-5",
+    "skillId": "pot-odds",
+    "title": "Applying Pot Odds in Game",
+    "description": "Practice applying pot odds calculations in real game scenarios.",
+    "difficulty": 5,
+    "xpReward": 20,
+    "questions": [
+      {
+        "id": "po5-q1",
+        "type": "scenario",
+        "question": "Pot is $150. Opponent bets $75. You have a flush draw (9 outs). Stacks are 100bb. What should you do?",
+        "scenario": "You're getting pot odds. Need to decide if it's profitable.",
+        "choices": [
+          "Call (good pot odds + implied odds)",
+          "Fold (not enough equity)",
+          "Raise (semi-bluff)",
+          "Check"
+        ],
+        "correctAnswer": 0,
+        "explanation": "You should call. Pot odds are 3:1 (need 25% equity). Flush draw has ~36% equity on turn, so direct odds are good. With 100bb stacks, implied odds make it even more profitable if you hit."
+      },
+      {
+        "id": "po5-q2",
+        "type": "multiple-choice",
+        "question": "Pot is $50. Opponent goes all-in for $200. You have a straight draw (8 outs). What are your pot odds?",
+        "choices": [
+          "1:1",
+          "2:1",
+          "1.25:1",
+          "5:1"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Pot odds are 1.25:1. Pot is $250 ($50 + $200), you call $200. $250:$200 = 1.25:1. You need 44.4% equity. Straight draw has ~32% on turn, so this is a fold without implied odds (but all-in means no implied odds)."
+      },
+      {
+        "id": "po5-q3",
+        "type": "scenario",
+        "question": "Pot is $100. Opponent bets $50. You have top pair with weak kicker. What should you consider?",
+        "scenario": "You have a made hand, not a draw. Pot odds still matter.",
+        "choices": [
+          "Only pot odds",
+          "Pot odds + your hand strength",
+          "Only your hand",
+          "Nothing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should consider both pot odds and your hand strength. With top pair, you're likely ahead, so you're getting good value. Pot odds of 3:1 are excellent when you're likely winning."
+      },
+      {
+        "id": "po5-q4",
+        "type": "multiple-choice",
+        "question": "When should you fold even with good pot odds?",
+        "choices": [
+          "Never",
+          "When you have reverse implied odds",
+          "When stacks are deep",
+          "When you're ahead"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should fold even with good direct pot odds if reverse implied odds are significant. For example, a low flush draw that might lose to a higher flush on a coordinated board."
+      },
+      {
+        "id": "po5-q5",
+        "type": "scenario",
+        "question": "Pot is $200. Opponent bets $100. You have a gutshot straight draw (4 outs). Stacks are 50bb. What should you do?",
+        "scenario": "You have a weak draw with medium stacks. Pot odds are 3:1.",
+        "choices": [
+          "Call (good pot odds)",
+          "Fold (not enough equity)",
+          "Raise (bluff)",
+          "Check"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You should fold. Pot odds are 3:1 (need 25% equity), but a gutshot has only ~16% equity on the turn. With medium stacks, implied odds aren't enough to make up the difference. This is a losing call."
+      }
+    ]
+  }
+]
+

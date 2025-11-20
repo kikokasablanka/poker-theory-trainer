@@ -1,0 +1,96 @@
+[
+  {
+    "id": "complete-3-lessons",
+    "title": "Complete 3 Lessons",
+    "description": "Finish 3 lessons today to earn bonus XP",
+    "type": "complete_lessons",
+    "target": 3,
+    "xpReward": 25,
+    "icon": "BookOpen"
+  },
+  {
+    "id": "earn-50-xp",
+    "title": "Earn 50 XP",
+    "description": "Accumulate 50 experience points today",
+    "type": "earn_xp",
+    "target": 50,
+    "xpReward": 25,
+    "icon": "Award"
+  },
+  {
+    "id": "perfect-streak-5",
+    "title": "Perfect Streak",
+    "description": "Get 5 questions correct in a row",
+    "type": "perfect_streak",
+    "target": 5,
+    "xpReward": 25,
+    "icon": "Target"
+  },
+  {
+    "id": "master-pot-odds",
+    "title": "Master Pot Odds",
+    "description": "Complete a Pot Odds lesson perfectly",
+    "type": "specific_topic",
+    "target": 1,
+    "topic": "pot-odds",
+    "xpReward": 25,
+    "icon": "Calculator"
+  },
+  {
+    "id": "complete-5-lessons",
+    "title": "Study Marathon",
+    "description": "Complete 5 lessons today",
+    "type": "complete_lessons",
+    "target": 5,
+    "xpReward": 30,
+    "icon": "BookOpen"
+  },
+  {
+    "id": "earn-100-xp",
+    "title": "XP Power Hour",
+    "description": "Earn 100 XP in a single day",
+    "type": "earn_xp",
+    "target": 100,
+    "xpReward": 30,
+    "icon": "Zap"
+  },
+  {
+    "id": "perfect-3-lessons",
+    "title": "Perfect Day",
+    "description": "Complete 3 lessons with perfect scores",
+    "type": "perfect_lessons",
+    "target": 3,
+    "xpReward": 35,
+    "icon": "Star"
+  },
+  {
+    "id": "master-hand-rankings",
+    "title": "Hand Rankings Expert",
+    "description": "Complete a Hand Rankings lesson perfectly",
+    "type": "specific_topic",
+    "target": 1,
+    "topic": "hand-rankings",
+    "xpReward": 25,
+    "icon": "Award"
+  },
+  {
+    "id": "master-position",
+    "title": "Position Master",
+    "description": "Complete a Position Play lesson perfectly",
+    "type": "specific_topic",
+    "target": 1,
+    "topic": "position-play",
+    "xpReward": 25,
+    "icon": "Compass"
+  },
+  {
+    "id": "earn-75-xp",
+    "title": "XP Boost",
+    "description": "Earn 75 XP today",
+    "type": "earn_xp",
+    "target": 75,
+    "xpReward": 30,
+    "icon": "TrendingUp"
+  }
+]
+

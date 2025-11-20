@@ -1,0 +1,51 @@
+[
+  {
+    "id": "hand-rankings",
+    "title": "Hand Rankings",
+    "description": "Master the fundamental poker hand rankings and learn to read the board like a pro.",
+    "icon": "Award",
+    "position": { "x": 0, "y": 0 },
+    "prerequisites": [],
+    "lessons": [
+      "hand-rankings-1",
+      "hand-rankings-2",
+      "hand-rankings-3",
+      "hand-rankings-4",
+      "hand-rankings-5"
+    ],
+    "crownLevels": 5
+  },
+  {
+    "id": "position-play",
+    "title": "Position Play",
+    "description": "Understand how position affects your strategy and learn to use it to your advantage.",
+    "icon": "Compass",
+    "position": { "x": 200, "y": 0 },
+    "prerequisites": ["hand-rankings"],
+    "lessons": [
+      "position-play-1",
+      "position-play-2",
+      "position-play-3",
+      "position-play-4",
+      "position-play-5"
+    ],
+    "crownLevels": 5
+  },
+  {
+    "id": "pot-odds",
+    "title": "Pot Odds 101",
+    "description": "Learn the mathematics of poker - calculate pot odds and make profitable decisions.",
+    "icon": "Calculator",
+    "position": { "x": 100, "y": 150 },
+    "prerequisites": ["hand-rankings"],
+    "lessons": [
+      "pot-odds-1",
+      "pot-odds-2",
+      "pot-odds-3",
+      "pot-odds-4",
+      "pot-odds-5"
+    ],
+    "crownLevels": 5
+  }
+]
+
